@@ -27,7 +27,7 @@ Built using React Native, Expo and a Node.js backend, Meemos explores how mobile
 | Live Web Application | [Launch Meemos](https://meemos-web.vercel.app/)              |
 | Backend Server       | [Render Backend](https://meemos.onrender.com)                |
 | Source Code          | [GitHub Repository](https://github.com/Simran-210803/Meemos) |
-| Mobile Platform      | React Native and Expo                                        |
+| Mobile Platform      | React Native and Expo.                                       |
 
 ## 📖 Project Overview
 
